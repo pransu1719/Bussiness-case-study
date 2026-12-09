@@ -1,0 +1,8 @@
+SKYROUTES PROFIT LAB - ROUTE INSIGHTS (Jan-Dec 2025, 20,000 flights, amounts in INR; 1 Cr = 1 crore)
+
+1. Overall the airline earned Rs 3,156 Cr revenue against Rs 2,757 Cr cost, giving Rs 399 Cr profit (12.6% margin) at 78.4% average seat occupancy.
+2. International routes are the profit engine: only 31% of flights but Rs 341 Cr of the profit (13.9% margin) versus Rs 58 Cr for domestic (8.3% margin). London and New York routes are the top earners - LHR-DEL (Rs 61 Cr), DEL-LHR (Rs 54 Cr), DEL-JFK (Rs 45 Cr).
+3. 10 of 36 routes lose money on average (SIN-BLR, BLR-SIN, DXB-AMD, PNQ-DEL, AMD-DXB, DEL-PNQ, GOI-DEL, DEL-GOI, AMD-BOM, BOM-AMD) - together a Rs 26 Cr loss. All of them fly at only 50-62% occupancy, while profitable routes run at 80-88%.
+4. Frequency is not the same as profit: DEL-BOM and BOM-DEL are the most frequent routes (1,200+ flights each) but earn only about Rs 1.1 lakh profit per flight, while long-haul routes earn far more per flight and per minute (LHR-DEL: Rs 14,700 revenue per flight-minute, rank 1).
+5. Profit is highly seasonal: December is the peak (Rs 82 Cr) and May/Nov are strong, but July-August fall into loss (Rs -1.8 Cr and Rs -5.1 Cr) - capacity should be cut or fares/promotions planned for the monsoon lean season.
+6. Recommendation: reduce flights or switch to smaller aircraft (e.g. ATR72, A320) on the 10 loss-making routes, add frequency on high-yield international routes, and review ATR72 flying, which lost money overall.
